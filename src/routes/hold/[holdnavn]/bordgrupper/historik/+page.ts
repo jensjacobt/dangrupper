@@ -1,4 +1,4 @@
-import { getTableGroupsHistory } from '$lib/persistence.svelte'
+import { getTableGroupsHistory } from '#lib/persistence.svelte.ts'
 import { error } from '@sveltejs/kit'
 import type { PageLoad } from './$types'
 

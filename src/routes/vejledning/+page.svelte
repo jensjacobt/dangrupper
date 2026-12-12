@@ -1,5 +1,5 @@
 <script>
-	import { resetDemoClass } from '$lib/persistence.svelte'
+	import { resetDemoClass } from '#lib/persistence.svelte.ts'
 	import { Download, Upload } from '@lucide/svelte'
 </script>
 

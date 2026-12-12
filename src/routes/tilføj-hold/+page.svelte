@@ -1,10 +1,10 @@
 <script lang="ts">
+	import ClassForm from '#lib/ClassForm.svelte'
+	import { addClass, setClassBeingAdded } from '#lib/persistence.svelte.ts'
+	import ReadMore from '#lib/ReadMore.svelte'
+	import { toaster } from '#lib/toaster.ts'
+	import { classNameToUrlName, getNextStudentId, sortedByName } from '#lib/utils.ts'
 	import { goto } from '$app/navigation'
-	import ClassForm from '$lib/ClassForm.svelte'
-	import { addClass, setClassBeingAdded } from '$lib/persistence.svelte'
-	import ReadMore from '$lib/ReadMore.svelte'
-	import { toaster } from '$lib/toaster'
-	import { classNameToUrlName, getNextStudentId, sortedByName } from '$lib/utils'
 	import type { PageProps } from './$types'
 
 	const { data }: PageProps = $props()
@@ -32,7 +32,7 @@
 		addClass(name, studs)
 			.then(() => {
 				resetClassBeingAdded()
-				goto(`/hold/${classNameToUrlName(name)}/`, { invalidateAll: true })
+				goto(`/hold/${classNameToUrlName(name)}/`, { refreshAll: true })
 				return
 			})
 			.catch((error) => {

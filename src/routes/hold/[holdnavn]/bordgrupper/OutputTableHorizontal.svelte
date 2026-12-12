@@ -1,7 +1,7 @@
 <script lang="ts">
-	import CopyToExcelButton from '$lib/CopyToExcelButton.svelte'
-	import TextFadeTransition from '$lib/TextFadeTransition.svelte'
-	import { toaster } from '$lib/toaster'
+	import CopyToExcelButton from '#lib/CopyToExcelButton.svelte'
+	import TextFadeTransition from '#lib/TextFadeTransition.svelte'
+	import { toaster } from '#lib/toaster.ts'
 
 	const { groups }: { groups: Student[][] } = $props()
 

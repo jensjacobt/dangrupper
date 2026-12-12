@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { invalidateAll } from '$app/navigation'
-	import { downloadJson, exportDatabaseToJson, getConflictingClasses, importClasses } from '$lib/persistence.svelte'
-	import { toaster } from '$lib/toaster'
+	import { downloadJson, exportDatabaseToJson, getConflictingClasses, importClasses } from '#lib/persistence.svelte.ts'
+	import { toaster } from '#lib/toaster.ts'
+	import { refreshAll } from '$app/navigation'
 	import { Download, Upload } from '@lucide/svelte'
 	import { Modal } from '@skeletonlabs/skeleton-svelte'
 
@@ -58,7 +58,7 @@
 
 		importClasses(io, ids)
 			.then(() => {
-				invalidateAll()
+				refreshAll()
 			})
 			.catch((err) => {
 				console.error('Import to DB failed', err)

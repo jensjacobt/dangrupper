@@ -1,4 +1,4 @@
-import { getRandomGroups } from '$lib/persistence.svelte'
+import { getRandomGroups } from '#lib/persistence.svelte.ts'
 import { error } from '@sveltejs/kit'
 import type { PageLoad } from './$types'
 

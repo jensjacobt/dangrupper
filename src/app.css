@@ -17,14 +17,15 @@ body {
 }
 
 .ordered-list {
-	@apply list-outside list-decimal space-y-2 ps-8 pb-4;	
+	@apply list-outside list-decimal space-y-2 ps-8 pb-4;
 }
 
 .unordered-list {
-	@apply list-outside list-disc space-y-2 ps-8 pb-4;	
+	@apply list-outside list-disc space-y-2 ps-8 pb-4;
 }
-.unordered-list li ul, .unordered-list li ol {
-	@apply list-outside space-y-2 ps-8 pt-2;	
+.unordered-list li ul,
+.unordered-list li ol {
+	@apply list-outside space-y-2 ps-8 pt-2;
 }
 .unordered-list li ul li {
 	list-style-type: circle;

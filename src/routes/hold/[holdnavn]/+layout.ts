@@ -1,4 +1,4 @@
-import { getActiveGroupType, getCurrentClass } from '$lib/persistence.svelte'
+import { getActiveGroupType, getCurrentClass } from '#lib/persistence.svelte.ts'
 import { redirect } from '@sveltejs/kit'
 import type { LayoutLoad } from './$types'
 

@@ -6,12 +6,9 @@
 	"experimentalTernaries": true,
 	"experimentalOperatorPosition": "start",
 	"semi": false,
-	"plugins": [
-		"prettier-plugin-svelte",
-		"prettier-plugin-tailwindcss"
-	],
+	"plugins": ["prettier-plugin-svelte", "prettier-plugin-tailwindcss"],
 	"tailwindStylesheet": "./src/app.css",
-	 "tailwindAttributes": ["triggerBase", "contentBase", "backdropClasses"],
+	"tailwindAttributes": ["triggerBase", "contentBase", "backdropClasses"],
 	"overrides": [
 		{
 			"files": "*.svelte",

@@ -1,4 +1,4 @@
-import { getClassBeingAdded } from '$lib/persistence.svelte'
+import { getClassBeingAdded } from '#lib/persistence.svelte.ts'
 import { error } from '@sveltejs/kit'
 import type { PageLoad } from './$types'
 

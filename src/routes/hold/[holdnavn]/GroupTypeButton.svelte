@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { goto } from '$app/navigation'
 	import { page } from '$app/state'
-	import { setActiveGroupType } from '$lib/persistence.svelte'
-	import { toaster } from '$lib/toaster'
-	import { classNameToUrlName } from '$lib/utils'
+	import { setActiveGroupType } from '#lib/persistence.svelte.ts'
+	import { toaster } from '#lib/toaster.ts'
+	import { classNameToUrlName } from '#lib/utils.ts'
 	import type { LayoutData } from './$types'
 
 	const { data, name, activeGroupType }: { data: LayoutData; name: string; activeGroupType: ActiveGroupType } = $props()

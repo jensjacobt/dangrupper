@@ -1,4 +1,4 @@
-import { invalidateAll } from '$app/navigation'
+import { refreshAll } from '$app/navigation'
 import { error } from '@sveltejs/kit'
 import { delMany, entries, get, keys, set, setMany, update } from 'idb-keyval'
 import { toaster } from './toaster'
@@ -136,7 +136,7 @@ const demoId = 'demo_4eea5857-9af5-4307-8353-aff36e8911c9'
 
 export function resetDemoClass() {
 	resetDemo().then(() => {
-		invalidateAll()
+		refreshAll()
 	})
 }
 

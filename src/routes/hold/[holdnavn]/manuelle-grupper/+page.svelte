@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { page } from '$app/state'
-	import CopyToExcelButton from '$lib/CopyToExcelButton.svelte'
-	import DisplayGroups from '$lib/DisplayGroups.svelte'
-	import { setManualGroups } from '$lib/persistence.svelte'
-	import ReadMore from '$lib/ReadMore.svelte'
-	import { groupsFromIds, idsFromGroups, sortedByName } from '$lib/utils'
+	import CopyToExcelButton from '#lib/CopyToExcelButton.svelte'
+	import DisplayGroups from '#lib/DisplayGroups.svelte'
+	import { setManualGroups } from '#lib/persistence.svelte.ts'
+	import ReadMore from '#lib/ReadMore.svelte'
+	import { groupsFromIds, idsFromGroups, sortedByName } from '#lib/utils.ts'
 	import Svelecte from 'svelecte'
 	import type { PageData } from './$types'
 

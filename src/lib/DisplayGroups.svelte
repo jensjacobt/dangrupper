@@ -10,7 +10,7 @@
 			<header class="card-header pb-2"><h6 class="h6">Gruppe {i + 1}</h6></header>
 			<section class="flex flex-col gap-3">
 				{#each groups[i] as _, j}
-					<div class="overflow-hidden overflow-ellipsis whitespace-nowrap">{groups[i][j].name}</div>
+					<div class="overflow-hidden text-ellipsis whitespace-nowrap">{groups[i][j].name}</div>
 				{/each}
 			</section>
 		</div>

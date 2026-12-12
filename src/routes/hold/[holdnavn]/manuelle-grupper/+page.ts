@@ -1,4 +1,4 @@
-import { getManualGroups } from '$lib/persistence.svelte'
+import { getManualGroups } from '#lib/persistence.svelte.ts'
 import { error } from '@sveltejs/kit'
 import type { PageLoad } from './$types'
 

@@ -1,8 +1,8 @@
 <script lang="ts">
+	import { downloadJson, exportClassToJson, removeClass } from '#lib/persistence.svelte.ts'
+	import { toaster } from '#lib/toaster.ts'
+	import { classNameToUrlName } from '#lib/utils.ts'
 	import { goto } from '$app/navigation'
-	import { downloadJson, exportClassToJson, removeClass } from '$lib/persistence.svelte'
-	import { toaster } from '$lib/toaster'
-	import { classNameToUrlName } from '$lib/utils'
 	import { Modal } from '@skeletonlabs/skeleton-svelte'
 	import type { LayoutProps } from './$types'
 	import GroupTypeButton from './GroupTypeButton.svelte'
@@ -33,7 +33,7 @@
 		console.log('Deleting class', data.currentClass.name)
 		removeClass(data.currentClass)
 			.then(() => {
-				goto('/', { invalidateAll: true })
+				goto('/', { refreshAll: true })
 				toaster.success({
 					description: `Slettede holdet ${data.currentClass.name}.`,
 				})
@@ -52,7 +52,7 @@
 
 <!-- Class bar -->
 <nav
-	class="mb-6 btn-group flex w-full flex-col items-start border-[1px] border-surface-500/20 bg-surface-50 p-2 dark:bg-surface-900"
+	class="mb-6 btn-group flex w-full flex-col items-start border border-surface-500/20 bg-surface-50 p-2 dark:bg-surface-900"
 >
 	<div class="grid w-full grid-cols-[1fr_auto] gap-16 whitespace-nowrap">
 		<h2 class="ml-4 h2">{data.currentClass.name}</h2>

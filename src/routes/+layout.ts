@@ -5,7 +5,7 @@ export const prerender = false // for SPA
 export const ssr = false // for SPA
 export const trailingSlash = 'always' // to match behavior of host (Netlify)
 
-import { getClasses, getIsMenuExpanded } from '$lib/persistence.svelte'
+import { getClasses, getIsMenuExpanded } from '#lib/persistence.svelte.ts'
 import type { LayoutLoad } from './$types'
 
 export const load: LayoutLoad = async () => {

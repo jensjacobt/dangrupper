@@ -1,9 +1,9 @@
 <script lang="ts">
+	import { setIsMenuExpanded } from '#lib/persistence.svelte.ts'
+	import { configureSvelecteGlobalOptions } from '#lib/svelecte-options.svelte.ts'
+	import { toaster } from '#lib/toaster.ts'
+	import { classNameToUrlName } from '#lib/utils.ts'
 	import { page } from '$app/state'
-	import { setIsMenuExpanded } from '$lib/persistence.svelte'
-	import { configureSvelecteGlobalOptions } from '$lib/svelecte-options.svelte'
-	import { toaster } from '$lib/toaster'
-	import { classNameToUrlName } from '$lib/utils'
 	import { Menu, School, UsersRound } from '@lucide/svelte'
 	import { Navigation, Toaster } from '@skeletonlabs/skeleton-svelte'
 	import '../app.css'
@@ -39,7 +39,7 @@
 <div class="grid h-screen grid-rows-[auto_1fr]">
 	<!-- Header -->
 	<header
-		class="grid w-full grid-cols-[1fr_auto] grid-rows-1 items-center border-b-[1px] border-surface-500/20 bg-surface-50 py-3 ps-6.25 pe-4 dark:bg-surface-900"
+		class="grid w-full grid-cols-[1fr_auto] grid-rows-1 items-center border-b border-surface-500/20 bg-surface-50 py-3 ps-6.25 pe-4 dark:bg-surface-900"
 	>
 		<span class="inline-flex items-center">
 			<a
